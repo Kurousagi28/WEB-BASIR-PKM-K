@@ -5,14 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Filosofi Motif Sasirangan</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.15em;
+  font-weight: 500;
+}
+p {
   font-family: 'Poppins', sans-serif;
+  font-size: 1em;
+  font-weight: 400;
 }
 
 body {
@@ -121,6 +129,14 @@ header {
   font-style: italic;
 }
 
+.quote-text {
+  animation: typing 4s steps(95, end) 0.5s forwards;
+  overflow: hidden;
+  white-space: normal;
+  display: inline-block;
+  max-width: 100%;
+}
+
 .source {
   position: absolute;
   top: 90px;
@@ -152,12 +168,21 @@ header {
   }
 }
 
+@keyframes typing {
+  from {
+    max-width: 0;
+  }
+  to {
+    max-width: 100%;
+  }
+}
+
 .hero h1 {
   animation: slideInFromLeft 0.8s ease-out;
 }
 
-.quote {
-  animation: slideInFromRight 0.8s ease-out 0.2s backwards;
+.quote-text {
+  animation: typing 4s steps(95, end) 0.5s forwards;
 }
 
 /* ===== ORNAMENT ===== */
@@ -222,8 +247,8 @@ header {
   <div class="sparkle">✦</div>
 
   <div class="quote">
-    “Setiap motif sasirangan memiliki filosofi dan makna yang dalam,
-    mencerminkan kearifan lokal dan nilai-nilai kehidupan masyarakat Banjar”
+    <div class="quote-text">"Setiap motif sasirangan memiliki filosofi dan makna yang dalam,
+    mencerminkan kearifan lokal dan nilai-nilai kehidupan masyarakat Banjar"</div>
   </div>
 
   <div class="ornament"></div>
